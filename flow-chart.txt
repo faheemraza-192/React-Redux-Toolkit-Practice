@@ -1,0 +1,44 @@
+                     ┌─────────────────────────┐
+                     │      User Interaction    │
+                     │   (Clicks a Button)      │
+                     └───────────┬─────────────┘
+                                 │
+                ┌────────────────┴─────────────────┐
+                │                                  │
+      ┌─────────────────────┐             ┌─────────────────────┐
+      │ + / - Button Click   │             │ Switch Theme Button │
+      │  (Counter)           │             │  (Theme)           │
+      └─────────┬───────────┘             └─────────┬───────────┘
+                │                                  │
+                ▼                                  ▼
+      ┌─────────────────────┐             ┌─────────────────────┐
+      │ dispatch(increment/ │             │ dispatch(toggleTheme()) │
+      │ decrement)          │             │                        │
+      │ (Redux.tsx)         │             │ (ThemeRedux.tsx)      │
+      └─────────┬───────────┘             └─────────┬───────────┘
+                │                                  │
+                ▼                                  ▼
+      ┌─────────────────────┐             ┌─────────────────────┐
+      │ counterSlice Reducer │             │ themeSlice Reducer  │
+      │ state.value += / -=  │             │ darkMode = !darkMode│
+      │ (counterSlice.ts)   │             │ (themeSlice.ts)    │
+      └─────────┬───────────┘             └─────────┬───────────┘
+                │                                  │
+                ▼                                  ▼
+      ┌─────────────────────┐             ┌─────────────────────┐
+      │ Redux Store Updates  │             │ Redux Store Updates │
+      │ state.counter.value  │             │ state.theme.darkMode│
+      └─────────┬───────────┘             └─────────┬───────────┘
+                │                                  │
+                ▼                                  ▼
+      ┌─────────────────────┐             ┌─────────────────────┐
+      │ useSelector Reads    │             │ useSelector Reads   │
+      │ state.counter.value  │             │ state.theme.darkMode│
+      │ (Redux.tsx)          │             │ (ThemeRedux.tsx)   │
+      └─────────┬───────────┘             └─────────┬───────────┘
+                │                                  │
+                ▼                                  ▼
+      ┌─────────────────────┐             ┌─────────────────────┐
+      │ UI Updates Counter   │             │ UI Updates Theme    │
+      │ <span>{count}</span> │             │ <p>{darkMode?...}</p>│
+      └─────────────────────┘             └─────────────────────┘
