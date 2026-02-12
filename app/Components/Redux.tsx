@@ -22,6 +22,7 @@ export default function Redux() {
       <button onClick={() => dispatch(increment())}>+</button>
       <span style={{ margin: "0 10px" }}>{count}</span>
       <button onClick={() => dispatch(decrement())}>-</button>
+
     </div>
   );
 }
