@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Redux from "./Components/Redux";
 import ThemeRedux from "./Components/ThemeRedux";
-
+import LoginForm from "./Components/LoginForm";
 
 export default function Home() {
   return (
@@ -11,7 +11,8 @@ export default function Home() {
         
         <hr/>
         <ThemeRedux />
-
+<hr/>
+<LoginForm />
       </div>
     </div>
   );

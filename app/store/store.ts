@@ -5,12 +5,14 @@ import counterReducer from "./counterSlice";
 
 import themeReducer from "./themeSlice"; 
 
+import authReducer from "./authSlice";
 
 // 1️⃣ Create store
 export const store = configureStore({
   reducer: {
     counter: counterReducer,
      theme: themeReducer, 
+     auth: authReducer,
   },
 });
 

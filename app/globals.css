@@ -24,3 +24,97 @@ body {
   color: var(--background);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+
+/*    LoginForm.tsx     S T A R T  */
+
+/* Login container card */
+.login-container {
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+  width: 350px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.login-container:hover {
+  transform: translateY(-5px);
+}
+
+/* Title */
+.login-title {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+/* Welcome text */
+.login-welcome {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Divider */
+.login-divider {
+  border: none;
+  border-top: 1px solid #eee;
+  margin-bottom: 20px;
+}
+
+/* Input field */
+.login-input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border 0.2s;
+}
+
+.login-input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 5px rgba(79, 70, 229, 0.5);
+}
+
+/* Buttons */
+.login-btn {
+  width: 100%;
+  padding: 12px 0;
+  margin-top: 5px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4f46e5;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-btn:hover {
+  background-color: #4338ca;
+}
+
+/* Logout button */
+.logout-btn {
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  border-radius: 8px;
+  background-color: #ef4444;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #b91c1c;
+}
+
+/*    LoginForm.tsx        E N D S */
